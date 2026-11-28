@@ -1,0 +1,258 @@
+---
+import { heroImage as heroPhoto } from '../lib/hero';
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import forestnor from '../images/forestnor.webp';
+import { localePath, langFromPath } from '../i18n';
+import { events, longDate, signupLabel, priceText, price, freeOffer, regularPriceText, text, meetUpTime, type Session } from '../data/events';
+
+
+interface Props {
+  session: Session;
+}
+
+const { session } = Astro.props;
+const lang = langFromPath(Astro.url.pathname);
+const p = (path: string) => localePath(lang, path);
+const name = events['sensory-connection'].name;
+
+const t = lang === 'no'
+  ? {
+      description: 'En lett skogstur til Tjennane med sansekontakt underveis (skogsbading), bål og en kopp te.',
+      back: 'Alle turer',
+      tagline: 'Når du kommer inn blant trærne, skjer det noe. Tankene stilner. Du senker garden, spenninger slipper taket, noe åpner seg. Du våkner.',
+      intro: [
+        'Velkommen til en rolig tur på en skogssti til Tjennane, laget for å hjelpe deg å komme ut av hodet og i kontakt med kroppen igjen gjennom sansene.',
+        'Sensory connection (skogsbading) bygger på shinrin-yoku, en japansk praksis der man tar inn skogen med alle sansene.',
+      ],
+      doHeading: 'Dette gjør vi:',
+      do: [
+        'Bruker pusten til å samle oppmerksomheten i kroppen og slippe overtenking',
+        'Stopper underveis for veiledet sansekontakt med naturen - syn, hørsel, lukt og berøring',
+        'Øver på å flytte fokus med vilje - fra smalt til vidt og tilbake igjen',
+        'Tenner bål og kobler oss til ilden med sansene',
+        'Drikker en kopp te sammen ved bålet',
+      ],
+      whoHeading: 'Hvem passer det for?',
+      who: [
+        'Deg som vil senke tempoet og lade opp i naturen',
+        'Deg som kjenner på stress eller lett havner i overtenking',
+        'Deg som vil ha en rolig tur, ikke en treningsøkt',
+        'Deg som er nysgjerrig på skogsbading',
+      ],
+      infoHeading: 'Praktisk info:',
+      experience: 'Du trenger ingen erfaring. Det er en lett tur i rolig tempo.',
+      language: 'Turen foregår på engelsk.',
+      questions: 'Ta gjerne <a href="/contact" class="font-semibold underline hover:text-sage transition-colors duration-200">kontakt</a> hvis du har spørsmål.',
+      bringHeading: 'Ta med:',
+      bring: ['Tursko med godt grep', 'Klær etter været, i lag du kan ta av og på - og noe varmt, lue og votter til når vi sitter stille ved bålet', 'Sitteunderlag', 'Vann', 'En liten pakke papirlommetørklær', 'Noe å spise (valgfritt)'],
+      weather: 'Vi går i nesten all slags vær, men blir forholdene farlige, avlyses turen.',
+      refund: 'Du får da pengene tilbake eller kan melde deg på en annen tur.', // left out for free sessions
+      injury: 'Har du en fersk eller pågående skade, bør du snakke med legen eller fysioterapeuten din før du blir med.',
+      dog: 'Denne turen passer ikke for hund.',
+      duration: 'Varighet', durationValue: 'Ca. 3 timer', date: 'Dato', meetUp: 'Oppmøte', meetingPoint: 'Møtested', tba: 'Kommer senere', price: 'Pris',
+      signup: 'Meld deg på', limited: 'Begrenset antall plasser.',
+    }
+  : {
+      description: 'An easy forest walk to Tjennane with sensory connection along the way (forest bathing), a fire and a cup of tea.',
+      back: 'All events',
+      tagline: 'The moment you step into trees, something shifts. The mind quietens. Your guard drops, tension releasing, something opening. You feel more awake.',
+      intro: [
+        'Welcome to an easy walk on a forest path to Tjennane, designed to help you step out of your head and reconnect with your body through your senses.',
+        'Sensory connection (forest bathing) is based on shinrin-yoku, a Japanese practice of taking in the forest through all the senses.',
+      ],
+      doHeading: "What we'll do:",
+      do: [
+        'Use the breath to focus attention in the body and ease out of overthinking',
+        'Stop along the way for guided sensory connection with nature - sight, sound, smell and touch',
+        'Practise shifting focus on purpose - from narrow to wide and back again',
+        'Make a fire and connect with it through the senses',
+        'Have a cup of tea together by the fire',
+      ],
+      whoHeading: 'Who is it for?',
+      who: [
+        'People who want to slow down and recharge in nature',
+        'People dealing with stress or a tendency to overthink',
+        'People looking for a gentle walk rather than a workout',
+        'People curious about forest bathing',
+      ],
+      infoHeading: 'Technical info:',
+      experience: 'No previous experience is needed. It is an easy walk at a slow pace.',
+      language: 'The event is held in English.',
+      questions: 'Please <a href="/en/contact" class="font-semibold underline hover:text-sage transition-colors duration-200">get in touch</a> if you have any questions.',
+      bringHeading: 'What to bring:',
+      bring: ['Walking shoes with a good grip', 'Clothes for the weather, in layers you can take on and off - plus something warm, a hat and gloves for sitting still by the fire', 'Seating mat', 'Water', 'Small pack of paper tissues', 'Snack (optional)'],
+      weather: 'We hike in most weather, however, if hazardous conditions arise, the hike will be cancelled.',
+      refund: 'You will receive a full refund or an option to rebook your trip.', // left out for free sessions
+      injury: 'If you have a recent or current injury, please check with your doctor or physio before participating.',
+      dog: 'This event is not suitable for bringing a dog.',
+      duration: 'Duration', durationValue: 'Approx 3 hours', date: 'Date', meetUp: 'Meet up', meetingPoint: 'Meeting point', tba: 'To be announced', price: 'Price',
+      signup: 'Sign up', limited: 'Places are limited.',
+    };
+
+const heroImage = await heroPhoto(forestnor, 65);
+---
+
+<Layout title={`${name} - ${session.spot ?? session.place} - Rewild`} description={t.description} preloadImage={heroImage}>
+
+  <!-- Navigation -->
+  <Nav />
+
+  <!-- Hero image -->
+  <section class="relative mt-[60px] overflow-hidden" style="height: 65vh;">
+    <img
+      src={heroImage.src}
+      srcset={heroImage.srcset}
+      sizes={heroImage.sizes}
+      alt=""
+      fetchpriority="high"
+      decoding="async"
+      class="absolute inset-0 w-full h-full object-cover" style="object-position: center 25%;"
+    />
+    <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(20,25,14,0.5) 0%, transparent 60%);"></div>
+    <a href={p('/#events')} class="absolute top-6 left-6 md:left-12 inline-flex items-center gap-2 text-xs tracking-[0.25em] uppercase font-light text-white hover:opacity-70 transition-opacity duration-200">
+      <span>←</span><span>{t.back}</span>
+    </a>
+  </section>
+
+  <!-- Title strip (bg-white) -->
+  <div class="bg-white py-10 px-6 text-center">
+    <p class="font-display font-normal italic text-forest text-[16pt] md:text-[20.5pt] lg:text-[25pt] leading-relaxed max-w-2xl mx-auto">{t.tagline}</p>
+  </div>
+
+  <!-- Intro section (bg-cream, matching 'You were built for this') -->
+  <section class="bg-cream pt-16 md:pt-24 pb-12 md:pb-[72px]">
+    <div class="max-w-6xl mx-auto px-6 md:px-12">
+      <div class="max-w-[420px]">
+        <h2 class="font-display font-bold text-4xl md:text-5xl text-forest mb-10 leading-tight">{name} - {session.spot ?? session.place}</h2>
+        <div class="space-y-5 text-forest font-light leading-relaxed text-[1.08rem]">
+          {(text(session, 'intro', lang) ?? t.intro).map(paragraph => (
+            <p>{paragraph}</p>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What we'll do strip (bg-white, full width) -->
+  <div class="bg-white pt-12 md:pt-[72px] pb-12 md:pb-[72px]">
+    <div class="max-w-6xl mx-auto px-6 md:px-12">
+      <div class="max-w-[420px]">
+        <h3 class="font-display font-medium text-3xl md:text-4xl text-forest leading-tight mb-6">{t.doHeading}</h3>
+        <div class="space-y-6">
+          {t.do.map(item => (
+            <div class="flex items-start gap-4">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-sage-light flex-shrink-0"></span>
+              <span class="text-[1.08rem] text-forest font-light leading-relaxed">{item}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="bg-cream pt-12 md:pt-[72px] pb-12 md:pb-[72px]">
+    <div class="max-w-6xl mx-auto px-6 md:px-12">
+      <div class="max-w-[420px]">
+        <div class="space-y-5 text-forest font-light leading-relaxed text-[1.08rem]">
+          <h3 class="font-display font-medium text-3xl md:text-4xl text-forest leading-tight">{t.whoHeading}</h3>
+          <div class="space-y-6">
+            {t.who.map(item => (
+              <div class="flex items-start gap-4">
+                <span class="mt-2 w-1.5 h-1.5 rounded-full bg-sage-light flex-shrink-0"></span>
+                <span class="text-[1.08rem] text-forest font-light leading-relaxed">{item}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practical info (bg-white) -->
+  <section class="bg-white pt-12 md:pt-[72px] pb-12 md:pb-[72px]">
+    <div class="max-w-6xl mx-auto px-6 md:px-12">
+      <div class="max-w-[420px]">
+        <h3 class="font-display font-medium text-3xl md:text-4xl text-forest mb-10 leading-tight">{t.infoHeading}</h3>
+        <div class="space-y-5 text-forest font-light leading-relaxed text-[1.08rem]">
+          <p>{t.experience}</p>
+          <p>{t.language}</p>
+          <p set:html={t.questions} />
+        </div>
+        <h3 class="font-display font-medium text-3xl md:text-4xl text-forest leading-tight mt-12 mb-6">{t.bringHeading}</h3>
+        <div class="space-y-6">
+          {t.bring.map(item => (
+            <div class="flex items-start gap-4">
+              <span class="mt-2 w-1.5 h-1.5 rounded-full bg-sage-light flex-shrink-0"></span>
+              <span class="text-[1.08rem] text-forest font-light leading-relaxed">{item}</span>
+            </div>
+          ))}
+        </div>
+        <p class="text-forest text-[1.08rem] font-light leading-relaxed mt-5">
+          {t.weather}{price(session) > 0 && ` ${t.refund}`}
+        </p>
+        <p class="text-forest text-[1.08rem] font-light leading-relaxed mt-5">
+          {t.injury}
+        </p>
+        <p class="text-forest text-[1.08rem] font-light leading-relaxed mt-5">
+          {t.dog}
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Details (bg-cream) -->
+  <section class="bg-cream pt-12 md:pt-[72px] pb-14 md:pb-20">
+    <div class="max-w-6xl mx-auto px-6 md:px-12">
+      <div class="grid md:grid-cols-[5fr_7fr] gap-16 md:gap-24">
+        <div>
+          <!-- Details -->
+          <div class="space-y-4">
+            <div class="flex gap-6">
+              <span class="text-xs tracking-[0.2em] uppercase text-sage/80 font-light w-28 flex-shrink-0">{t.duration}</span>
+              <span class="text-base text-forest font-light">{text(session, 'duration', lang) ?? t.durationValue}</span>
+            </div>
+            <div class="flex gap-6">
+              <span class="text-xs tracking-[0.2em] uppercase text-sage/80 font-light w-28 flex-shrink-0">{t.date}</span>
+              <span class="text-base text-forest font-light">{longDate(session, lang)}</span>
+            </div>
+            <div class="flex gap-6">
+              <span class="text-xs tracking-[0.2em] uppercase text-sage/80 font-light w-28 flex-shrink-0">{t.meetUp}</span>
+              <span class="text-base text-forest font-light">{meetUpTime(session)}</span>
+            </div>
+            <div class="flex gap-6">
+              <span class="text-xs tracking-[0.2em] uppercase text-sage/80 font-light w-28 flex-shrink-0">{t.meetingPoint}</span>
+              <span class="text-base text-forest font-light">
+                {session.mapUrl
+                  ? <a href={session.mapUrl} target="_blank" rel="noopener" class="font-semibold underline hover:text-sage transition-colors duration-200">{session.meetingPoint}</a>
+                  : session.meetingPoint ?? t.tba}
+              </span>
+            </div>
+            <div class="flex gap-6">
+              <span class="text-xs tracking-[0.2em] uppercase text-sage/80 font-light w-28 flex-shrink-0">{t.price}</span>
+              <span class="text-base text-forest font-light">
+                {freeOffer(session) && <s class="text-forest/50 mr-2">{regularPriceText(session, lang)}</s>}
+                {priceText(session, lang)}
+              </span>
+            </div>
+            <p class="pt-2 text-sm text-sage font-light">{t.limited}</p>
+            <div class="pt-10">
+              <a
+                href={`${p('/signup')}?event=${encodeURIComponent(signupLabel(session))}`}
+                class="inline-block px-10 py-4 bg-forest text-white text-xs tracking-[0.25em] uppercase font-light hover:bg-sage transition-colors duration-300"
+              >
+                {t.signup}
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <Footer />
+
+</Layout>

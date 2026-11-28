@@ -3,9 +3,10 @@
 import type { ImageMetadata } from 'astro';
 import skolapparn from '../images/skolapparn.webp';
 import nordkollenHero from '../images/nordkollen-hero.webp';
+import forestnor from '../images/forestnor.webp';
 import type { Lang } from '../i18n';
 
-export type EventId = 'evening-reset' | 'rewild-course';
+export type EventId = 'evening-reset' | 'rewild-course' | 'sensory-connection';
 
 type EventInfo = {
   name: string;
@@ -43,6 +44,19 @@ export const events: Record<EventId, EventInfo> = {
     no: {
       alt: 'Rewild Trip - tur over en hel dag',
       description: 'En dagstur til Nordkollen bygget rundt skadeforebygging, funksjonell styrke, økt fokus, avspenning og motstandskraft.',
+    },
+  },
+  'sensory-connection': {
+    name: 'Sensory Connection',
+    href: '/sensory-connection',
+    image: forestnor,
+    alt: 'Sensory Connection - forest walk',
+    hours: 3,
+    price: 0,
+    description: 'An easy walk on a forest path with sensory connection along the way (forest bathing), focus shifting exercises, a fire and a cup of tea.',
+    no: {
+      alt: 'Sensory Connection - tur i skogen',
+      description: 'En lett tur på skogssti med sansekontakt underveis (skogsbading), øvelser i å flytte fokus, bål og en kopp te.',
     },
   },
 };
@@ -244,6 +258,14 @@ export const sessions: Session[] = [
       routeInfo: 'Ruten er 7,6 km tur-retur, på en middels krevende sti.',
       description: 'En hel dag med praktisk trening i terrenget. Du lærer gangteknikker og øvelser underveis som reduserer risikoen for skader og gir balanse - både fysisk og mentalt.',
     },
+  },
+  {
+    event: 'sensory-connection', date: '2026-12-05', time: '11:00', place: 'Porsgrunn', spot: 'Tjennane', difficulty: 'Easy',
+    meetingPoint: 'Parkering for Svarteberget og Nordkollen', mapUrl: 'https://www.google.com/maps?q=59.18604216274942,9.803863873385133',
+  },
+  {
+    event: 'sensory-connection', date: '2026-12-12', time: '11:00', place: 'Porsgrunn', spot: 'Tjennane', difficulty: 'Easy',
+    meetingPoint: 'Parkering for Svarteberget og Nordkollen', mapUrl: 'https://www.google.com/maps?q=59.18604216274942,9.803863873385133',
   },
 ].sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
 
