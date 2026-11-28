@@ -6,7 +6,7 @@ import nordkollenHero from '../images/nordkollen-hero.webp';
 import forestnor from '../images/forestnor.webp';
 import type { Lang } from '../i18n';
 
-export type EventId = 'evening-reset' | 'rewild-course' | 'sensory-connection';
+export type EventId = 'evening-reset' | 'rewild-course' | 'sensory-immersion';
 
 type EventInfo = {
   name: string;
@@ -46,16 +46,16 @@ export const events: Record<EventId, EventInfo> = {
       description: 'En dagstur til Nordkollen bygget rundt skadeforebygging, funksjonell styrke, økt fokus, avspenning og motstandskraft.',
     },
   },
-  'sensory-connection': {
-    name: 'Sensory Connection',
-    href: '/sensory-connection',
+  'sensory-immersion': {
+    name: 'Sensory Immersion',
+    href: '/sensory-immersion',
     image: forestnor,
-    alt: 'Sensory Connection - forest walk',
+    alt: 'Sensory Immersion - forest walk',
     hours: 3,
-    price: 0,
+    price: 50,
     description: 'An easy walk on a forest path with sensory connection along the way (forest bathing), focus shifting exercises, a fire and a cup of tea.',
     no: {
-      alt: 'Sensory Connection - tur i skogen',
+      alt: 'Sensory Immersion - tur i skogen',
       description: 'En lett tur på skogssti med sansekontakt underveis (skogsbading), øvelser i å flytte fokus, bål og en kopp te.',
     },
   },
@@ -260,11 +260,11 @@ export const sessions: Session[] = [
     },
   },
   {
-    event: 'sensory-connection', date: '2026-12-05', time: '11:00', place: 'Porsgrunn', spot: 'Tjennane', difficulty: 'Easy',
+    event: 'sensory-immersion', date: '2026-12-05', time: '11:00', place: 'Porsgrunn', spot: 'Tjennane', difficulty: 'Easy',
     meetingPoint: 'Parkering for Svarteberget og Nordkollen', mapUrl: 'https://www.google.com/maps?q=59.18604216274942,9.803863873385133',
   },
   {
-    event: 'sensory-connection', date: '2026-12-12', time: '11:00', place: 'Porsgrunn', spot: 'Tjennane', difficulty: 'Easy',
+    event: 'sensory-immersion', date: '2026-12-12', time: '11:00', place: 'Porsgrunn', spot: 'Tjennane', difficulty: 'Easy',
     meetingPoint: 'Parkering for Svarteberget og Nordkollen', mapUrl: 'https://www.google.com/maps?q=59.18604216274942,9.803863873385133',
   },
 ].sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));

@@ -2,7 +2,7 @@
 // the wording and "What to bring" lists below are written for each event.
 
 export type Trip = {
-  event: 'evening-reset' | 'rewild-course' | 'sensory-connection';
+  event: 'evening-reset' | 'rewild-course' | 'sensory-immersion';
   title: string; // e.g. "Evening Reset - Skolapparåsen"
   date: string;
   longDate: string; // e.g. "Tuesday 3 November"
@@ -50,8 +50,8 @@ const templates = {
     cancelled: 'trip',
     notes: ['If you have a recent or current injury, please check with your doctor or physio before participating.', 'This event is not suitable for bringing a dog.'],
   },
-  'sensory-connection': {
-    confirmed: 'Thank you for booking - your place on Sensory Connection is confirmed.',
+  'sensory-immersion': {
+    confirmed: 'Thank you for booking - your place on Sensory Immersion is confirmed.',
     excited: "I'm excited for you to join us on this trip!",
     when: (t: Trip) => `${t.longDate}, ${t.timeRange}`,
     bring: [
