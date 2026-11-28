@@ -51,7 +51,7 @@ const templates = {
     notes: ['If you have a recent or current injury, please check with your doctor or physio before participating.', 'This event is not suitable for bringing a dog.'],
   },
   'forest-bathing': {
-    confirmed: 'Thank you for booking - your place on Forest Bathing & Breath is confirmed.',
+    confirmed: 'Thank you for booking - your place on Forest Bathing, Breath & Fire is confirmed.',
     excited: "I'm excited for you to join us on this trip!",
     when: (t: Trip) => `${t.longDate}, ${t.timeRange}`,
     bring: [
