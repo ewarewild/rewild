@@ -6,7 +6,7 @@ import nordkollenHero from '../images/nordkollen-hero.webp';
 import forestnor from '../images/forestnor.webp';
 import type { Lang } from '../i18n';
 
-export type EventId = 'evening-reset' | 'rewild-course' | 'breath-and-senses';
+export type EventId = 'evening-reset' | 'rewild-course' | 'forest-bathing';
 
 type EventInfo = {
   name: string;
@@ -46,17 +46,17 @@ export const events: Record<EventId, EventInfo> = {
       description: 'En dagstur til Nordkollen bygget rundt skadeforebygging, funksjonell styrke, økt fokus, avspenning og motstandskraft.',
     },
   },
-  'breath-and-senses': {
-    name: 'Breath & Senses',
-    href: '/breath-and-senses',
+  'forest-bathing': {
+    name: 'Forest Bathing & Breath',
+    href: '/forest-bathing-and-breath',
     image: forestnor,
-    alt: 'Breath & Senses - forest walk',
+    alt: 'Forest Bathing & Breath - forest walk',
     hours: 3,
     price: 50,
     description: 'An easy walk on a forest path with sensory connection along the way (forest bathing), focus shifting exercises, a fire and a cup of tea.',
     no: {
-      name: 'Pust og sanser',
-      alt: 'Pust og sanser - tur i skogen',
+      name: 'Skogsbading og pust',
+      alt: 'Skogsbading og pust - tur i skogen',
       description: 'En lett tur på skogssti med sansekontakt underveis (skogsbading), øvelser i å flytte fokus, bål og en kopp te.',
     },
   },
@@ -261,11 +261,11 @@ export const sessions: Session[] = [
     },
   },
   {
-    event: 'breath-and-senses', date: '2026-12-05', time: '11:00', place: 'Porsgrunn', spot: 'Tjennane', difficulty: 'Easy',
+    event: 'forest-bathing', date: '2026-12-05', time: '11:00', place: 'Porsgrunn', spot: 'Tjennane', difficulty: 'Easy',
     meetingPoint: 'Parkering for Svarteberget og Nordkollen', mapUrl: 'https://www.google.com/maps?q=59.18604216274942,9.803863873385133',
   },
   {
-    event: 'breath-and-senses', date: '2026-12-12', time: '11:00', place: 'Porsgrunn', spot: 'Tjennane', difficulty: 'Easy',
+    event: 'forest-bathing', date: '2026-12-12', time: '11:00', place: 'Porsgrunn', spot: 'Tjennane', difficulty: 'Easy',
     meetingPoint: 'Parkering for Svarteberget og Nordkollen', mapUrl: 'https://www.google.com/maps?q=59.18604216274942,9.803863873385133',
   },
 ].sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));

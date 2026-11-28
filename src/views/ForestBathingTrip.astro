@@ -15,7 +15,7 @@ interface Props {
 const { session } = Astro.props;
 const lang = langFromPath(Astro.url.pathname);
 const p = (path: string) => localePath(lang, path);
-const name = eventText('breath-and-senses', lang).name;
+const name = eventText('forest-bathing', lang).name;
 
 const t = lang === 'no'
   ? {
