@@ -52,7 +52,7 @@ export const events: Record<EventId, EventInfo> = {
     image: forestnor,
     alt: 'Forest Bathing, Breath & Fire - forest walk',
     hours: 3,
-    price: 100,
+    price: 70,
     description: 'An easy walk on a forest path with sensory connection along the way (forest bathing), focus shifting exercises, a fire and a cup of tea.',
     no: {
       name: 'Skogsbading, pust og bål',
