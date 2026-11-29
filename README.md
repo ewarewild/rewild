@@ -613,3 +613,4 @@ Kalenderkortene justert så forsiden ikke gjentar seg ("tar vare på leddene" st
 - 29. november 2026: Ressurser, White 2019: "Rundt 20 000 personer: ..." -> "En undersøkelse blant nesten 20 000 personer viste at ...". Seksjon 1 ferdig.
 - 29. november 2026: Ressurser: seksjon 2-overskrift uendret. Bratman 2015: "gjentakende negative tanker" -> "tilbakevendende negative tanker" ("gjentakende" brukes om handlinger; "grubling" unngått, Ewa synes det er tungt).
 - 29. november 2026: Ressurser: Pearce 2022 uendret. Kredlow 2015: "Oversikt over 66 studier: ..." -> "En gjennomgang av 66 studier viste at ...". Seksjon 2 ferdig.
+- 29. november 2026: Ressurser: seksjon 3-overskrift uendret. Tittel "Oversikt over systematiske oversikter (2021)" -> "Sammenstilling av forskningsoversikter (2021)" (unngår "oversikt over oversikter").
