@@ -12,7 +12,7 @@ const heroImage = await heroPhoto(trees, 65);
 
 const lang = langFromPath(Astro.url.pathname);
 
-type Source = { title: string; titleEn?: string; url: string; no: string; en: string }; // titleEn: only when the title itself is Norwegian
+type Source = { title: string; titleEn?: string; url: string; urlEn?: string; no: string; en: string }; // titleEn/urlEn: only when the title or page is Norwegian
 type Section = { no: string; en: string; sources: Source[] };
 
 const sections: Section[] = [
@@ -194,7 +194,9 @@ const sections: Section[] = [
       },
       {
         title: 'EU-OSHA: Muskel- og skjelettlidelser',
+        titleEn: 'EU-OSHA: Musculoskeletal disorders',
         url: 'https://osha.europa.eu/no/themes/musculoskeletal-disorders',
+        urlEn: 'https://osha.europa.eu/en/themes/musculoskeletal-disorders',
         no: 'Arbeidsrelaterte muskel- og skjelettplager henger sammen med ensidig og anstrengende arbeid.',
         en: 'Work-related musculoskeletal problems are linked to repetitive and strenuous work.',
       },
@@ -262,7 +264,7 @@ const t = lang === 'no'
               <div class="flex items-start gap-4">
                 <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-sage-light flex-shrink-0"></span>
                 <div class="text-forest font-light leading-relaxed text-[1.08rem]">
-                  <a href={source.url} target="_blank" rel="noopener" class="font-semibold underline hover:text-sage transition-colors duration-200">{lang === 'en' ? source.titleEn ?? source.title : source.title}</a>
+                  <a href={lang === 'en' ? source.urlEn ?? source.url : source.url} target="_blank" rel="noopener" class="font-semibold underline hover:text-sage transition-colors duration-200">{lang === 'en' ? source.titleEn ?? source.title : source.title}</a>
                   <p class="mt-1">{source[lang]}</p>
                 </div>
               </div>
