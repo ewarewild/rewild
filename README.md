@@ -603,3 +603,4 @@ Kalenderkortene justert så forsiden ikke gjentar seg ("tar vare på leddene" st
 - 29. november 2026: Ressurser, første setning: "bygger på forskning og erfaring" (EN: "grounded in research and experience").
 - 29. november 2026: Ressurser: hero-bilde (trees.webp, 65vh som de andre undersidene).
 - 29. november 2026: Ressurser, innledning: "erfaring og forskning" (rekkefølge snudd); "og mange studier er små" fjernet (NO + EN).
+- 29. november 2026: Ressurser, innledning: siste setning om at forskningen er i utvikling / lenker til oversiktsartikler fjernet (NO + EN).
