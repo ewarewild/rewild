@@ -611,3 +611,4 @@ Kalenderkortene justert så forsiden ikke gjentar seg ("tar vare på leddene" st
 - 29. november 2026: Ressurser, Ulrich 1991: "mer fullstendig" -> "bedre"; "når de så natur enn bymiljø" -> "når de så på natur enn når de så på bymiljø"; "vi er utviklet for å" -> "mennesket har utviklet seg til å".
 - 29. november 2026: Ressurser, Berman 2008: "bedret evnen til å konsentrere seg, mer enn ..." -> "bedret konsentrasjonsevnen mer enn en tur i byen."
 - 29. november 2026: Ressurser, White 2019: "Rundt 20 000 personer: ..." -> "En undersøkelse blant nesten 20 000 personer viste at ...". Seksjon 1 ferdig.
+- 29. november 2026: Ressurser: seksjon 2-overskrift uendret. Bratman 2015: "gjentakende negative tanker" -> "tilbakevendende negative tanker" ("gjentakende" brukes om handlinger; "grubling" unngått, Ewa synes det er tungt).
