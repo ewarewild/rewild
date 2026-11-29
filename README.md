@@ -569,3 +569,4 @@ Kalenderkortene justert så forsiden ikke gjentar seg ("tar vare på leddene" st
 - 29. november 2026: Bedrift, Kropp i bevegelse: yogapunktet -> "... motvirker følgene av å sitte lenge i samme stilling eller bevege seg lite" (EN: "... counteract the effects of long periods of sitting or limited movement"). "Innslag av" / "some" fjernet fra sansepunktet.
 - 29. november 2026: Bedrift, Kropp i bevegelse, "Best for" (EN): "teams who sit a lot" -> "teams who sit a lot or have limited movement at work" (Ewas ordlyd - folk kan bevege seg mye, men i et begrenset bevegelsesutslag).
 - 29. november 2026: Bedrift, Helgekurs: "Uten forstyrrelser og med tid til å gå ..." -> "Tid til å gå ..." (EN: "No distractions, and time to go ..." -> "Time to go ..."). Ewas ønske.
+- 29. november 2026: Bedrift, Weekend retreat (EN): "lift mood" -> "elevate mood". Norsk ("gir bedre humør") uendret.
