@@ -618,3 +618,4 @@ Kalenderkortene justert så forsiden ikke gjentar seg ("tar vare på leddene" st
 - 29. november 2026: Ressurser, sammenstillingen 2021: "Samler forskningen på opphold i skog: tegn på ..." -> "... og finner tegn på ...".
 - 29. november 2026: Ressurser, Antonelli 2019: "Metaanalyse: ... opphold i by." -> "En metaanalyse viste ... enn etter et opphold i byen."
 - 29. november 2026: Ressurser, Ideno 2017: "20 studier med 732 deltakere: ..." -> "En analyse av 20 studier med 732 deltakere viste ...". Seksjon 3 ferdig.
+- 29. november 2026: Ressurser: seksjon 4-overskrift uendret. Zaccaro 2018: "under 10 pust i minuttet" -> "under 10 åndedrag i minuttet". "Styrker kroppens hvilesystem" beholdt (Ewas valg), NO + EN.
