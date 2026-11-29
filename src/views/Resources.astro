@@ -5,6 +5,10 @@ import Layout from '../layouts/Layout.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 import { langFromPath } from '../i18n';
+import { heroImage as heroPhoto } from '../lib/hero';
+import trees from '../images/trees.webp';
+
+const heroImage = await heroPhoto(trees, 65);
 
 const lang = langFromPath(Astro.url.pathname);
 
@@ -215,13 +219,26 @@ const t = lang === 'no'
     };
 ---
 
-<Layout title={t.title} description={t.description}>
+<Layout title={t.title} description={t.description} preloadImage={heroImage}>
 
   <!-- Navigation -->
   <Nav />
 
+  <!-- Hero image -->
+  <section class="relative mt-[60px] overflow-hidden" style="height: 65vh;">
+    <img
+      src={heroImage.src}
+      srcset={heroImage.srcset}
+      sizes={heroImage.sizes}
+      alt=""
+      fetchpriority="high"
+      decoding="async"
+      class="absolute inset-0 w-full h-full object-cover"
+    />
+  </section>
+
   <!-- Intro (bg-cream) -->
-  <section class="bg-cream pt-36 pb-16 md:pt-44 md:pb-24">
+  <section class="bg-cream py-16 md:py-24">
     <div class="max-w-6xl mx-auto px-6 md:px-12">
       <div class="max-w-2xl">
         <h1 class="font-display font-bold text-4xl md:text-5xl text-forest mb-10 leading-tight">{t.heading}</h1>
