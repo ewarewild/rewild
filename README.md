@@ -631,3 +631,4 @@ Kalenderkortene justert så forsiden ikke gjentar seg ("tar vare på leddene" st
 - 29. november 2026: Ressurser, Slater 2019: "Det finnes ingen ene riktige holdning." -> "Det finnes ikke én riktig holdning." (direkte fra "no single correct").
 - 29. november 2026: Ressurser, Cochrane 2022: "Yoga gir små forbedringer i ryggsmerter og funksjon, ..." -> "Yoga gir små forbedringer ved ryggsmerter, omtrent som annen ryggtrening." ("forbedringer i ryggsmerter" var ulogisk; "litt mindre ryggsmerter" forkastet - Ewa ville beholde "små forbedringer").
 - 29. november 2026: Ressurser: EU-OSHA-sammendraget uendret. Engelsk side lenker nå til engelsk EU-OSHA-side med engelsk tittel ("EU-OSHA: Musculoskeletal disorders"); norsk side som før.
+- 29. november 2026: Ressurser: NAV-sammendraget uendret. Engelsk tittel på engelsk side: "NAV: Sick leave due to musculoskeletal disorders (2024, in Norwegian)". Norsk gjennomgang av Ressurser ferdig.
