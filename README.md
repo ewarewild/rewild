@@ -628,3 +628,4 @@ Kalenderkortene justert så forsiden ikke gjentar seg ("tar vare på leddene" st
 - 29. november 2026: Ressurser: Dantas 2023 og studien om kneskålsmerter (2022) uendret ("kneskålsmerter" beholdt - forståelig, Ewas valg).
 - 29. november 2026: Ressurser, metaanalyse om fotmuskler 2024: "gir bedre fotbue" -> "styrker fotbuen". Seksjon 6 ferdig.
 - 29. november 2026: Ressurser: seksjon 7-overskrift uendret. Swain 2020: "Gjennomgang av 41 oversikter: ingen enighet ..." -> "En gjennomgang av 41 forskningsoversikter fant ingen enighet ...".
+- 29. november 2026: Ressurser, Slater 2019: "Det finnes ingen ene riktige holdning." -> "Det finnes ikke én riktig holdning." (direkte fra "no single correct").
