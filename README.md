@@ -612,3 +612,4 @@ Kalenderkortene justert så forsiden ikke gjentar seg ("tar vare på leddene" st
 - 29. november 2026: Ressurser, Berman 2008: "bedret evnen til å konsentrere seg, mer enn ..." -> "bedret konsentrasjonsevnen mer enn en tur i byen."
 - 29. november 2026: Ressurser, White 2019: "Rundt 20 000 personer: ..." -> "En undersøkelse blant nesten 20 000 personer viste at ...". Seksjon 1 ferdig.
 - 29. november 2026: Ressurser: seksjon 2-overskrift uendret. Bratman 2015: "gjentakende negative tanker" -> "tilbakevendende negative tanker" ("gjentakende" brukes om handlinger; "grubling" unngått, Ewa synes det er tungt).
+- 29. november 2026: Ressurser: Pearce 2022 uendret. Kredlow 2015: "Oversikt over 66 studier: ..." -> "En gjennomgang av 66 studier viste at ...". Seksjon 2 ferdig.
