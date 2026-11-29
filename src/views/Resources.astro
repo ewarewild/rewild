@@ -12,7 +12,7 @@ const heroImage = await heroPhoto(trees, 65);
 
 const lang = langFromPath(Astro.url.pathname);
 
-type Source = { title: string; url: string; no: string; en: string };
+type Source = { title: string; titleEn?: string; url: string; no: string; en: string }; // titleEn: only when the title itself is Norwegian
 type Section = { no: string; en: string; sources: Source[] };
 
 const sections: Section[] = [
@@ -70,6 +70,7 @@ const sections: Section[] = [
     sources: [
       {
         title: 'Sammenstilling av forskningsoversikter (2021), IJERPH',
+        titleEn: 'Review of systematic reviews (2021), IJERPH',
         url: 'https://pubmed.ncbi.nlm.nih.gov/33670337/',
         no: 'Samler forskningen på opphold i skog: tegn på gunstig effekt på blodtrykk, stress, depresjon og angst.',
         en: 'Sums up the research on time in forests: signs of a beneficial effect on blood pressure, stress, depression and anxiety.',
@@ -148,18 +149,21 @@ const sections: Section[] = [
       },
       {
         title: 'Dantas et al. (2023), randomisert studie',
+        titleEn: 'Dantas et al. (2023), randomised trial',
         url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10457687/',
         no: 'Åtte uker med styrketrening for fot og ankel ga mindre knesmerter og bedre funksjon ved kneartrose.',
         en: 'Eight weeks of foot and ankle strengthening reduced knee pain and improved function in knee osteoarthritis.',
       },
       {
         title: 'Randomisert studie om kneskålsmerter (2022)',
+        titleEn: 'Randomised trial on patellofemoral pain (2022)',
         url: 'https://pubmed.ncbi.nlm.nih.gov/35168620/',
         no: 'Øvelser for legg og fot virket like godt mot knesmerter som øvelser for hofte og kjerne.',
         en: 'Exercises for the lower leg and foot worked as well for knee pain as hip and core exercises.',
       },
       {
         title: 'Metaanalyse om fotmuskler (2024)',
+        titleEn: 'Meta-analysis on foot muscles (2024)',
         url: 'https://pubmed.ncbi.nlm.nih.gov/39480362/',
         no: 'Styrketrening av de små musklene i foten gir bedre fotbue.',
         en: 'Strengthening the small muscles of the foot improves the foot arch.',
@@ -258,7 +262,7 @@ const t = lang === 'no'
               <div class="flex items-start gap-4">
                 <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-sage-light flex-shrink-0"></span>
                 <div class="text-forest font-light leading-relaxed text-[1.08rem]">
-                  <a href={source.url} target="_blank" rel="noopener" class="font-semibold underline hover:text-sage transition-colors duration-200">{source.title}</a>
+                  <a href={source.url} target="_blank" rel="noopener" class="font-semibold underline hover:text-sage transition-colors duration-200">{lang === 'en' ? source.titleEn ?? source.title : source.title}</a>
                   <p class="mt-1">{source[lang]}</p>
                 </div>
               </div>
