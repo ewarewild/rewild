@@ -574,3 +574,4 @@ Kalenderkortene justert så forsiden ikke gjentar seg ("tar vare på leddene" st
 - 29. november 2026: Bedrift, Helgekurs, siste setning: "... de kan ta med seg inn i hverdagen." -> "... inn i jobb og hverdag." (EN: "... into everyday life." -> "... into work and everyday life.").
 - 29. november 2026: Bedrift, Hvile og nærvær, punkt 2: "demper uro og grubling" -> "roer ned et travelt hode". Hvorfor: matcher engelsk ("calm a busy mind"); "grubling" kan virke tungt/dystert.
 - 29. november 2026: Bedrift, Hvile og nærvær: listeinnledning, punkt 1 og punkt 3 ("bedrer evnen til å være til stede i stressende situasjoner") uendret.
+- 29. november 2026: Bedrift, alle tre tilbudene: "reduserer mentale forstyrrelser" -> "reduserer distraksjoner". Hvorfor: "mentale forstyrrelser" ligger nær "psykiske forstyrrelser" (psykiske lidelser) og kan misforstås, særlig på en HMS-side.
