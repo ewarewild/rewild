@@ -49,7 +49,6 @@ const t = lang === 'no'
       bring: ['Tursko med godt grep', 'Klær etter været, i lag du kan ta av og på - og noe varmt, lue og votter til når vi sitter stille ved bålet', 'Sitteunderlag', 'Vann', 'En liten pakke papirlommetørklær', 'Noe å spise (valgfritt)'],
       weather: 'Vi går i nesten all slags vær, men blir forholdene farlige, avlyses turen.',
       refund: 'Du får da pengene tilbake eller kan melde deg på en annen tur.', // left out for free sessions
-      injury: 'Har du en fersk eller pågående skade, bør du snakke med legen eller fysioterapeuten din før du blir med.',
       dog: 'Denne turen passer ikke for hund.',
       duration: 'Varighet', durationValue: 'Ca. 3 timer', date: 'Dato', meetUp: 'Oppmøte', meetingPoint: 'Møtested', tba: 'Kommer senere', price: 'Pris',
       signup: 'Meld deg på', limited: 'Begrenset antall plasser.',
@@ -85,7 +84,6 @@ const t = lang === 'no'
       bring: ['Walking shoes with a good grip', 'Clothes for the weather, in layers you can take on and off - plus something warm, a hat and gloves for sitting still by the fire', 'Seating mat', 'Water', 'Small pack of paper tissues', 'Snack (optional)'],
       weather: 'We hike in most weather, however, if hazardous conditions arise, the hike will be cancelled.',
       refund: 'You will receive a full refund or an option to rebook your trip.', // left out for free sessions
-      injury: 'If you have a recent or current injury, please check with your doctor or physio before participating.',
       dog: 'This event is not suitable for bringing a dog.',
       duration: 'Duration', durationValue: 'Approx 3 hours', date: 'Date', meetUp: 'Meet up', meetingPoint: 'Meeting point', tba: 'To be announced', price: 'Price',
       signup: 'Sign up', limited: 'Places are limited.',
@@ -191,9 +189,6 @@ const heroImage = await heroPhoto(forestnor, 65);
         </div>
         <p class="text-forest text-[1.08rem] font-light leading-relaxed mt-5">
           {t.weather}{price(session) > 0 && ` ${t.refund}`}
-        </p>
-        <p class="text-forest text-[1.08rem] font-light leading-relaxed mt-5">
-          {t.injury}
         </p>
         <p class="text-forest text-[1.08rem] font-light leading-relaxed mt-5">
           {t.dog}
