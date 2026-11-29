@@ -607,3 +607,4 @@ Kalenderkortene justert så forsiden ikke gjentar seg ("tar vare på leddene" st
 - 29. november 2026: Ressurser, første setning: "bygger på forskning, utdanning og mange års erfaring" (EN: "grounded in research, training and years of experience"). "Training" oversatt med "utdanning" (faglig utdanning, ikke fysisk trening).
 - 29. november 2026: Ressurser, første setning: rekkefølge snudd - "mange års erfaring, utdanning og forskning" (EN: "years of experience, training and research").
 - 29. november 2026: Ressurser, norsk gjennomgang: overskrift og setning 1 uendret. Setning 2: "studier og oversikter" -> "studier og forskningsoversikter"; komma før "til" fjernet (fra ... til ...).
+- 29. november 2026: Ressurser, seksjon 1: "Hvorfor naturen hjelper oss å hente oss inn" -> "Hvorfor vi henter oss inn i naturen". Hvorfor: "oss ... oss" var klønete; speiler innledningen.
