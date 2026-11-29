@@ -25,14 +25,14 @@ const t = lang === 'no'
       intro: [
         'Velkommen til en rolig tur på skogssti til Tjennane, der vi bruker sansene til å komme ut av hodet og i kontakt med kroppen igjen.',
         'Turen kombinerer skogsbading med pusteøvelser og fokustrening.',
-        'Forskning har vist at skogsbading kan senke nivået av stresshormoner, blodtrykket og pulsen, gi bedre humør og dempe uro.',
+        '<a href="https://slu.se/en/departments/forest-ecology-management/forskning/nordic-nature-health-hub/research/The_research_situation_in_detail/Forest_bathing" target="_blank" rel="noopener" class="font-semibold underline hover:text-sage transition-colors duration-200">Forskning</a> har vist at skogsbading kan senke nivået av stresshormoner, blodtrykket og pulsen, gi bedre humør og dempe uro.',
       ],
       doHeading: 'Dette gjør vi:',
       do: [
         'Bruker pusten til å samle oppmerksomheten i kroppen og gi tankene en pause',
         'Stopper underveis og tar inn naturen med sansene - syn, hørsel, lukt og berøring - med veiledning',
         'Øver på å flytte fokus bevisst - for å styrke konsentrasjonen',
-        'Tenner bål, kjenner varmen og nyter en kopp te',
+        'Tenner bål og nyter en kopp te',
       ],
       whoHeading: 'Hvem passer det for?',
       who: [
@@ -60,7 +60,7 @@ const t = lang === 'no'
       intro: [
         'Welcome to an easy walk on a forest path to Tjennane, designed to help you step out of your head and reconnect with your body through your senses.',
         'It combines forest bathing with awareness training through the breath and focus.',
-        'Research on forest bathing has shown it can lower stress hormones, blood pressure and heart rate, improve mood and reduce feelings of anxiety.',
+        '<a href="https://slu.se/en/departments/forest-ecology-management/forskning/nordic-nature-health-hub/research/The_research_situation_in_detail/Forest_bathing" target="_blank" rel="noopener" class="font-semibold underline hover:text-sage transition-colors duration-200">Research</a> on forest bathing has shown it can lower stress hormones, blood pressure and heart rate, improve mood and reduce feelings of anxiety.',
       ],
       doHeading: "What we'll do:",
       do: [
@@ -126,7 +126,7 @@ const heroImage = await heroPhoto(forestnor, 65);
         <h2 class="font-display font-bold text-4xl md:text-5xl text-forest mb-10 leading-tight">{name} - {session.spot ?? session.place}</h2>
         <div class="space-y-5 text-forest font-light leading-relaxed text-[1.08rem]">
           {(text(session, 'intro', lang) ?? t.intro).map(paragraph => (
-            <p>{paragraph}</p>
+            <p set:html={paragraph} />
           ))}
         </div>
       </div>
