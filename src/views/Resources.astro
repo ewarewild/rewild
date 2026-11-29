@@ -1,0 +1,258 @@
+---
+// Research behind the content of Rewild's programmes. Shared by /ressurser (Norwegian) and /en/resources.
+// Only link reviews/studies we have checked; keep the wording modest ("linked to", "can") - see README.
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import { langFromPath } from '../i18n';
+
+const lang = langFromPath(Astro.url.pathname);
+
+type Source = { title: string; url: string; no: string; en: string };
+type Section = { no: string; en: string; sources: Source[] };
+
+const sections: Section[] = [
+  {
+    no: 'Hvorfor naturen hjelper oss å hente oss inn',
+    en: 'Why nature helps us recover',
+    sources: [
+      {
+        title: 'Ulrich et al. (1991), Journal of Environmental Psychology',
+        url: 'https://doi.org/10.1016/S0272-4944(05)80184-7',
+        no: 'Stressede deltakere hentet seg raskere og mer fullstendig inn når de så natur enn bymiljø. Teorien bak er at vi er utviklet for å slappe av i trygge naturomgivelser.',
+        en: 'Stressed participants recovered faster and more fully when viewing nature than urban settings. The theory behind it is that we evolved to relax in safe natural surroundings.',
+      },
+      {
+        title: 'Berman, Jonides & Kaplan (2008), Psychological Science',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/19121124/',
+        no: 'En tur i naturen bedret evnen til å konsentrere seg, mer enn en tur i byen.',
+        en: 'A walk in nature improved the ability to concentrate, more than a walk in the city.',
+      },
+      {
+        title: 'White et al. (2019), Scientific Reports',
+        url: 'https://doi.org/10.1038/s41598-019-44097-3',
+        no: 'Rundt 20 000 personer: minst 120 minutter i naturen i uka henger sammen med bedre helse og trivsel.',
+        en: 'Nearly 20,000 people: at least 120 minutes a week in nature is linked to better health and wellbeing.',
+      },
+    ],
+  },
+  {
+    no: 'Turgåing for kropp og hode',
+    en: 'Walking and hiking for body and mind',
+    sources: [
+      {
+        title: 'Bratman et al. (2015), PNAS',
+        url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4507237/',
+        no: 'En tur på 90 minutter i naturen dempet gjentakende negative tanker og aktiviteten i et hjerneområde knyttet til dem. En tur i byen ga ikke samme effekt.',
+        en: 'A 90-minute walk in nature reduced repetitive negative thinking and activity in a brain area linked to it. A city walk did not.',
+      },
+      {
+        title: 'Pearce et al. (2022), JAMA Psychiatry',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/35416941/',
+        no: 'Fysisk aktivitet tilsvarende rundt 2,5 timer rask gange i uka henger sammen med 25 % lavere risiko for depresjon.',
+        en: 'Physical activity equal to about 2.5 hours of brisk walking a week is linked to a 25% lower risk of depression.',
+      },
+      {
+        title: 'Kredlow et al. (2015), Journal of Behavioral Medicine',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/25596964/',
+        no: 'Oversikt over 66 studier: regelmessig fysisk aktivitet gir bedre søvnkvalitet.',
+        en: 'A review of 66 studies: regular physical activity improves sleep quality.',
+      },
+    ],
+  },
+  {
+    no: 'Skogsbading',
+    en: 'Forest bathing',
+    sources: [
+      {
+        title: 'Oversikt over systematiske oversikter (2021), IJERPH',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/33670337/',
+        no: 'Samler forskningen på opphold i skog: tegn på gunstig effekt på blodtrykk, stress, depresjon og angst.',
+        en: 'Sums up the research on time in forests: signs of a beneficial effect on blood pressure, stress, depression and anxiety.',
+      },
+      {
+        title: 'Antonelli et al. (2019), International Journal of Biometeorology',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/31001682/',
+        no: 'Metaanalyse: lavere nivå av stresshormonet kortisol etter skogsbading enn etter opphold i by.',
+        en: 'Meta-analysis: lower levels of the stress hormone cortisol after forest bathing than after time in the city.',
+      },
+      {
+        title: 'Ideno et al. (2017), BMC Complementary and Alternative Medicine',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/28814305/',
+        no: '20 studier med 732 deltakere: lavere blodtrykk i skog enn i andre omgivelser.',
+        en: '20 trials with 732 participants: lower blood pressure in forests than in other settings.',
+      },
+    ],
+  },
+  {
+    no: 'Pust',
+    en: 'Breath',
+    sources: [
+      {
+        title: 'Zaccaro et al. (2018), Frontiers in Human Neuroscience',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/30245619/',
+        no: 'Rolig pust (under 10 pust i minuttet) gir mer avslapning og mindre uro, og styrker kroppens hvilesystem.',
+        en: 'Slow breathing (under 10 breaths a minute) increases relaxation, reduces anxiety and strengthens the body\'s rest-and-recover system.',
+      },
+      {
+        title: 'Zelano et al. (2016), Journal of Neuroscience',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/27927961/',
+        no: 'Pust gjennom nesen synkroniserer rytmer i hjerneområder for følelser og hukommelse. Effekten forsvant ved munnpust.',
+        en: 'Breathing through the nose syncs rhythms in brain areas for emotion and memory. The effect faded with mouth breathing.',
+      },
+      {
+        title: 'Lundberg et al. (1996), Acta Physiologica Scandinavica',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/8971255/',
+        no: 'Nesepust fører nitrogenoksid fra bihulene ned i lungene og ga bedre oksygenopptak enn munnpust.',
+        en: 'Nasal breathing carries nitric oxide from the sinuses to the lungs and gave better oxygen uptake than mouth breathing.',
+      },
+    ],
+  },
+  {
+    no: 'Skadeforebygging og balanse',
+    en: 'Injury prevention and balance',
+    sources: [
+      {
+        title: 'Schiftan et al. (2015), Journal of Science and Medicine in Sport',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/24831756/',
+        no: 'Metaanalyse: trening av balanse og kroppsfølelse (propriosepsjon) ga rundt 35 % færre ankelforstuelser.',
+        en: 'Meta-analysis: training balance and body awareness (proprioception) gave about 35% fewer ankle sprains.',
+      },
+      {
+        title: 'Hübscher et al. (2010), Medicine & Science in Sports & Exercise',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/19952811/',
+        no: 'Systematisk oversikt: nevromuskulær trening og balansetrening reduserer risikoen for skader.',
+        en: 'Systematic review: neuromuscular and balance training reduce the risk of injury.',
+      },
+      {
+        title: 'Li et al. (2005), Journal of the American Geriatrics Society',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/16078955/',
+        no: 'Gange på ujevnt underlag bedret balanse, fysisk funksjon og blodtrykk mer enn vanlig gange.',
+        en: 'Walking on uneven surfaces improved balance, physical function and blood pressure more than ordinary walking.',
+      },
+    ],
+  },
+  {
+    no: 'Føtter, knær og gangteknikk',
+    en: 'Feet, knees and walking technique',
+    sources: [
+      {
+        title: 'Radin et al. (1991), Journal of Orthopaedic Research',
+        url: 'https://doi.org/10.1002/jor.1100090312',
+        no: 'Personer med knesmerter landet hardere på hælen, med raskere kraftøkning, enn personer uten smerter.',
+        en: 'People with knee pain landed harder on the heel, with a faster rise in force, than people without pain.',
+      },
+      {
+        title: 'Dantas et al. (2023), randomisert studie',
+        url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10457687/',
+        no: 'Åtte uker med styrketrening for fot og ankel ga mindre knesmerter og bedre funksjon ved kneartrose.',
+        en: 'Eight weeks of foot and ankle strengthening reduced knee pain and improved function in knee osteoarthritis.',
+      },
+      {
+        title: 'Randomisert studie om kneskålsmerter (2022)',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/35168620/',
+        no: 'Øvelser for legg og fot virket like godt mot knesmerter som øvelser for hofte og kjerne.',
+        en: 'Exercises for the lower leg and foot worked as well for knee pain as hip and core exercises.',
+      },
+      {
+        title: 'Metaanalyse om fotmuskler (2024)',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/39480362/',
+        no: 'Styrketrening av de små musklene i foten gir bedre fotbue.',
+        en: 'Strengthening the small muscles of the foot improves the foot arch.',
+      },
+    ],
+  },
+  {
+    no: 'Holdning, sitting og ensidig belastning',
+    en: 'Posture, sitting and repetitive strain',
+    sources: [
+      {
+        title: 'Swain et al. (2020), Journal of Biomechanics',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/31451200/',
+        no: 'Gjennomgang av 41 oversikter: ingen enighet om at holdning eller sitting forårsaker ryggsmerter.',
+        en: 'A review of 41 reviews: no consensus that posture or sitting causes back pain.',
+      },
+      {
+        title: 'Slater et al. (2019), "Sit Up Straight": Time to Re-evaluate',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/31366294/',
+        no: 'Det finnes ingen ene riktige holdning. Variert bevegelse ser ut til å bety mer.',
+        en: 'There is no single correct posture. Varied movement seems to matter more.',
+      },
+      {
+        title: 'Cochrane (2022), Yoga for chronic low back pain',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/36398843/',
+        no: 'Yoga gir små forbedringer i ryggsmerter og funksjon, omtrent som annen ryggtrening.',
+        en: 'Yoga gives small improvements in back pain and function, similar to other back exercise.',
+      },
+      {
+        title: 'EU-OSHA: Muskel- og skjelettlidelser',
+        url: 'https://osha.europa.eu/no/themes/musculoskeletal-disorders',
+        no: 'Arbeidsrelaterte muskel- og skjelettplager henger sammen med ensidig og anstrengende arbeid.',
+        en: 'Work-related musculoskeletal problems are linked to repetitive and strenuous work.',
+      },
+      {
+        title: 'NAV: Utvikling i sykefravær med muskel- og skjelettlidelser (2024)',
+        url: 'https://nav.no/_/attachment/inline/fe2c6c59-2e28-4294-bd3b-5ea481cab516:695af7ea6e23091635e6041ecda590b7da2dcdf9/Utvikling%20i%20sykefrav%C3%A6r%20med%20muskel%20og%20skjelettlidelser.pdf',
+        no: 'Muskel- og skjelettlidelser og psykiske lidelser er de største årsakene til sykefravær i Norge.',
+        en: 'Musculoskeletal and mental health problems are the biggest causes of sick leave in Norway.',
+      },
+    ],
+  },
+];
+
+const t = lang === 'no'
+  ? {
+      title: 'Ressurser - Rewild',
+      description: 'Forskningen bak Rewild: studier og oversikter om natur, turgåing, skogsbading, pust og skadeforebygging.',
+      heading: 'Ressurser',
+      intro: 'Øvelsene i Rewild bygger på forskning. Her finner du studier og oversikter som underbygger dem - fra hvorfor vi henter oss bedre inn i naturen, til hvordan balansetrening reduserer skaderisikoen. Forskningen på feltet er fortsatt i utvikling, og mange studier er små, så jeg lenker til oversiktsartikler der det er mulig.',
+    }
+  : {
+      title: 'Resources - Rewild',
+      description: 'The research behind Rewild: studies and reviews on nature, hiking, forest bathing, breath and injury prevention.',
+      heading: 'Resources',
+      intro: "The practices in Rewild's programmes are grounded in research. Here you'll find studies and reviews that back them up - from why we recover better in nature to how balance training reduces the risk of injury. Research in this field is still growing, and many studies are small, so I link to reviews that sum up the evidence wherever possible.",
+    };
+---
+
+<Layout title={t.title} description={t.description}>
+
+  <!-- Navigation -->
+  <Nav />
+
+  <!-- Intro (bg-cream) -->
+  <section class="bg-cream pt-36 pb-16 md:pt-44 md:pb-24">
+    <div class="max-w-6xl mx-auto px-6 md:px-12">
+      <div class="max-w-2xl">
+        <h1 class="font-display font-bold text-4xl md:text-5xl text-forest mb-10 leading-tight">{t.heading}</h1>
+        <p class="text-forest font-light leading-relaxed text-[1.08rem]">{t.intro}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sources by topic (bg-white) -->
+  <section class="bg-white py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-6 md:px-12 space-y-16 md:space-y-20">
+      {sections.map(section => (
+        <div class="grid md:grid-cols-[5fr_7fr] gap-6 md:gap-24">
+          <h2 class="font-display font-medium text-2xl md:text-3xl text-forest leading-tight">{section[lang]}</h2>
+          <div class="space-y-6">
+            {section.sources.map(source => (
+              <div class="flex items-start gap-4">
+                <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-sage-light flex-shrink-0"></span>
+                <div class="text-forest font-light leading-relaxed text-[1.08rem]">
+                  <a href={source.url} target="_blank" rel="noopener" class="font-semibold underline hover:text-sage transition-colors duration-200">{source.title}</a>
+                  <p class="mt-1">{source[lang]}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <Footer />
+
+</Layout>

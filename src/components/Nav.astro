@@ -19,6 +19,7 @@ const links = lang === 'no'
       { href: '/#about', label: 'Om meg' },
       { href: '/the-story', label: 'Historien' },
       { href: '/one-to-one', label: '1:1' },
+      { href: '/ressurser', label: 'Ressurser' },
       { href: '/contact', label: 'Kontakt' },
     ].map(l => ({ ...l, href: p(l.href) }))
   : [
@@ -27,6 +28,7 @@ const links = lang === 'no'
       { href: '/#about', label: 'About' },
       { href: '/the-story', label: 'The Story' },
       { href: '/one-to-one', label: '1:1' },
+      { href: '/ressurser', label: 'Resources' },
       { href: '/contact', label: 'Contact' },
     ].map(l => ({ ...l, href: p(l.href) }));
 links.push({ href: p('/bedrift'), label: lang === 'no' ? 'For bedrifter' : 'For business' });
