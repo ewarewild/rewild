@@ -617,3 +617,4 @@ Kalenderkortene justert så forsiden ikke gjentar seg ("tar vare på leddene" st
 - 29. november 2026: Ressurser: feilretting - kildetitler var felles for begge språk, så fire norske titler sto på den engelske siden. Lagt til titleEn for disse (Review of systematic reviews / randomised trial / Randomised trial on patellofemoral pain / Meta-analysis on foot muscles).
 - 29. november 2026: Ressurser, sammenstillingen 2021: "Samler forskningen på opphold i skog: tegn på ..." -> "... og finner tegn på ...".
 - 29. november 2026: Ressurser, Antonelli 2019: "Metaanalyse: ... opphold i by." -> "En metaanalyse viste ... enn etter et opphold i byen."
+- 29. november 2026: Ressurser, Ideno 2017: "20 studier med 732 deltakere: ..." -> "En analyse av 20 studier med 732 deltakere viste ...". Seksjon 3 ferdig.
