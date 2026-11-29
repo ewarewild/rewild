@@ -576,3 +576,4 @@ Kalenderkortene justert så forsiden ikke gjentar seg ("tar vare på leddene" st
 - 29. november 2026: Bedrift, Hvile og nærvær: listeinnledning, punkt 1 og punkt 3 ("bedrer evnen til å være til stede i stressende situasjoner") uendret.
 - 29. november 2026: Bedrift, alle tre tilbudene: "reduserer mentale forstyrrelser" -> "reduserer distraksjoner". Hvorfor: "mentale forstyrrelser" ligger nær "psykiske forstyrrelser" (psykiske lidelser) og kan misforstås, særlig på en HMS-side.
 - 29. november 2026: Bedrift, Hvile og nærvær, punkt 5: "gjør det lettere å koble av fra jobbmodus" -> "gjør det lettere å legge fra seg jobben". Hvorfor: "koble av fra" blander "koble av" og "koble fra"; "jobbmodus" er anglifisert. "Komme ut av jobbmodus" forkastet ("ut av" står i punkt 1).
+- 29. november 2026: Bedrift, Hvile og nærvær, punkt 6: "gir bedre humør og et klarere hode" -> "gir bedre humør og klarere tanker". Hvorfor: "hode" sto ellers tre ganger i listen (punkt 1, 2 og 6).
