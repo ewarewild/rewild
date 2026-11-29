@@ -602,3 +602,4 @@ Kalenderkortene justert så forsiden ikke gjentar seg ("tar vare på leddene" st
 - 29. november 2026: Ny side Ressurser (/ressurser, EN /en/resources) med forskning som underbygger innholdet i programmene: natur og restitusjon, turgåing, skogsbading, pust (inkl. nesepust), skadeforebygging og balanse, føtter/knær/gangteknikk, holdning/sitting/ensidig belastning. Lagt i menyen etter 1:1. Utelatt (for svak forskning): knevalgus ved gange, orientering i terreng. i18n: støtte for ulik URL på norsk og engelsk (enSlugs).
 - 29. november 2026: Ressurser, første setning: "bygger på forskning og erfaring" (EN: "grounded in research and experience").
 - 29. november 2026: Ressurser: hero-bilde (trees.webp, 65vh som de andre undersidene).
+- 29. november 2026: Ressurser, innledning: "erfaring og forskning" (rekkefølge snudd); "og mange studier er små" fjernet (NO + EN).
