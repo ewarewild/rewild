@@ -555,3 +555,4 @@ Kalenderkortene justert så forsiden ikke gjentar seg ("tar vare på leddene" st
 - 29. november 2026: Skogsbading, pust og bål, "Hvem passer det for?", punkt 3 ("Deg som vil ha en rolig tur, ikke en treningsøkt") uendret - naturlig og tydelig.
 - 29. november 2026: Skogsbading, pust og bål, "Hvem passer det for?", punkt 4 ("Deg som er nysgjerrig på skogsbading") uendret. Merknad: siden forklarer ikke lenger hva skogsbading er (shinrin-yoku-setningen fjernet) - vurderes ved innledningen.
 - 29. november 2026: Skogsbading, pust og bål, "Praktisk info": overskrift og "Du trenger ingen erfaring. Det er en lett tur i rolig tempo." uendret.
+- 29. november 2026: Skogsbading, pust og bål, "Ta med": overskrift og "Tursko med godt grep" uendret. (Hoppet over "Turen foregår på engelsk." og kontaktsetningen - tas senere.)
