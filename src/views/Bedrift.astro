@@ -7,11 +7,11 @@ import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
-import forestsun from '../images/forestsun.webp';
+import lifjell2 from '../images/lifjell2.webp';
 import eva from '../images/eva.webp';
 import { langFromPath, localePath } from '../i18n';
 
-const heroImage = await heroPhoto(forestsun, 65);
+const heroImage = await heroPhoto(lifjell2, 65);
 const lang = langFromPath(Astro.url.pathname);
 
 const t = lang === 'no'
